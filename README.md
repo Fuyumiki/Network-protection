@@ -78,31 +78,31 @@
 
 
 
-![nmap -sA](/sys-pattern-homework/img/nmap-sA.png)
+![nmap -sA](img/nmap-sA.png)
 
-![fail2ban-sA](/sys-pattern-homework/img/fail2ban-sA.png)
-
----
-
-![nmap -sT](/sys-pattern-homework/img/nmap-sT.png)
-
-![fail2ban-sT](/sys-pattern-homework/img/fail2ban-sA.png)
+![fail2ban-sA](img/fail2ban-sA.png)
 
 ---
 
-![nmap -sS](/sys-pattern-homework/img/nmap-sS.png)
+![nmap -sT](img/nmap-sT.png)
 
-![fail2ban -sS](/sys-pattern-homework/img/fail2ban-sS.png)
+![fail2ban-sT](img/fail2ban-sA.png)
 
 ---
 
-![nmap -sV-eve](/sys-pattern-homework/img/nmap-sV-eve.png)
+![nmap -sS](img/nmap-sS.png)
 
-![nmap -sV-eve-alert](/sys-pattern-homework/img/nmap-sV-eve-alert.png)
+![fail2ban -sS](img/fail2ban-sS.png)
 
-![nmap -sV-eve-fast-log](/sys-pattern-homework/img/nmap-sV-eve-fast-log.png)
+---
 
-![fail2ban -sV](/sys-pattern-homework/img/fail2ban-sS.png)
+![nmap -sV-eve](img/nmap-sV-eve.png)
+
+![nmap -sV-eve-alert](img/nmap-sV-eve-alert.png)
+
+![nmap -sV-eve-fast-log](img/nmap-sV-eve-fast-log.png)
+
+![fail2ban -sV](img/fail2ban-sS.png)
 ---
 
 ### Задание 2
@@ -111,9 +111,10 @@
 
 
 
-![fail2ban-hydra](/sys-pattern-homework/img/fail2ban-hydra.png)
+![fail2ban-hydra](img/fail2ban-hydra.png)
 
-![suricata-hydra](/sys-pattern-homework/img/suricata-hydra.png)
+![suricata-hydra](img/suricata-hydra.png)
 
 
 ---
+пщ
